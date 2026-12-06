@@ -42,7 +42,7 @@
     "@tailwindcss/vite": "4.3.4",
     "@tanstack/solid-virtual": "3.13.53",
     "@types/smtp-server": "3.5.13",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "electron-vite": "6.0.0",
     "smtp-server": "3.21.3",
     "solid-js": "1.9.18",
